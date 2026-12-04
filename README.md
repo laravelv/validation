@@ -9,10 +9,10 @@ pipe rules, custom rule registry, nested validation. Analog: Laravel
 ```sh
 mkdir -p .vmodules/laravelv
 git clone https://github.com/laravelv/validation .vmodules/laravelv/validation
-git -C .vmodules/laravelv/validation checkout v0.1.0
+git -C .vmodules/laravelv/validation checkout v0.5.0
 # framework is also required:
 git clone https://github.com/laravelv/framework .vmodules/laravel
-git -C .vmodules/laravel checkout v0.4.0
+git -C .vmodules/laravel checkout v0.5.0
 ```
 
 ## Use

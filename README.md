@@ -1,4 +1,4 @@
-# laravel-v/validation
+# laravelv/validation
 
 Validation engine for Laravel V (`import validation`). Composable pipe rules,
 custom rule registry, nested validation. Analog: Laravel `Validator`.
@@ -7,10 +7,10 @@ custom rule registry, nested validation. Analog: Laravel `Validator`.
 
 ```sh
 mkdir -p .vmodules
-git clone https://github.com/laravel-v/validation .vmodules/validation
+git clone https://github.com/laravelv/validation .vmodules/validation
 git -C .vmodules/validation checkout v0.1.0
 # framework is also required:
-git clone https://github.com/laravel-v/framework .vmodules/laravel
+git clone https://github.com/laravelv/framework .vmodules/laravel
 git -C .vmodules/laravel checkout v0.1.0
 ```
 

@@ -35,3 +35,21 @@ fn test_custom_rule_and_nested() {
 	flat := flatten_nested({'user': {'email': 'a@x.io'}})
 	assert flat['user.email'] == 'a@x.io'
 }
+
+struct NamedThing {
+	name string
+}
+
+fn (n NamedThing) validate() ! {
+	if n.name == '' {
+		return error('validation: name is required')
+	}
+}
+
+fn test_validatable_interface() {
+	ok := NamedThing{'x'}
+	ok.validate() or { panic(err) }
+	mut failed := false
+	NamedThing{''}.validate() or { failed = true }
+	assert failed
+}

@@ -1,7 +1,7 @@
 # Agent Guide — laravelv/validation
 
 Standalone validation package. No dependencies beyond the V stdlib (facade
-needs `laravelv/framework` in `.vmodules/laravel`).
+needs `laravelv/laravel` in `.vmodules/laravelv/laravel`).
 
 - Rules live in `validation.v` (`Validator.validate`); custom rules in
   `validation_custom.v` (`RuleRegistry`, `flatten_nested`).

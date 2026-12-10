@@ -8,4 +8,4 @@ needs `laravelv/laravel` in `.vmodules/laravelv/laravel`).
 - Unknown rule names are ignored by design (registries layer on top).
 - Keep error strings stable (`validation: <field> <reason>`) — skeleton
   feature tests assert on them.
-- Verify: `v vet . && v test .` (plus stock 0.5.2 loop before push).
+- Verify: `v vet . && v test .` (plus stock 0.5.3 loop before push).
